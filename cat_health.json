@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-03T06:19:45.722387+00:00",
+ "generated": "2026-12-04T14:27:43.103379+00:00",
  "cats": {
-  "tee": 2402,
+  "tee": 2325,
   "longsleeve": 773,
-  "top": 992,
-  "hoodie_sweat": 1708,
-  "windrunner": 584,
-  "jeans": 1049,
-  "sweats": 940,
-  "pants": 1021,
-  "shorts": 1019,
-  "jacket_outerwear": 1328,
-  "footwear": 1499,
-  "headwear": 1424,
-  "accessory": 654,
-  "underwear": 222,
-  "set": 534,
-  "other": 758
+  "top": 1033,
+  "hoodie_sweat": 1637,
+  "windrunner": 609,
+  "jeans": 1071,
+  "sweats": 929,
+  "pants": 1052,
+  "shorts": 1076,
+  "jacket_outerwear": 1357,
+  "footwear": 1511,
+  "headwear": 1423,
+  "accessory": 638,
+  "underwear": 203,
+  "set": 539,
+  "other": 731
  },
  "rows": 16907,
- "instock": 15142
+ "instock": 14950
 }
